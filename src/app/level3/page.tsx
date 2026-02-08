@@ -57,7 +57,7 @@ export default function Level3() {
                 <section className="bg-white/50 backdrop-blur-md p-8 md:p-12 rounded-[3rem] border-2 border-accent/20 shadow-2xl space-y-8">
                     <div className="space-y-4">
                         <p className="text-2xl md:text-3xl font-bold text-primary italic leading-relaxed">
-                            "i gave 5 freinds something. <br />
+                            "i gave 4 freinds something. <br />
                             add up shuffle and write the number"
                         </p>
                         <div className="inline-block bg-valentine-pink/50 px-6 py-2 rounded-full border border-primary/20">
@@ -75,7 +75,7 @@ export default function Level3() {
                                 { name: "why why why", phone: "919862746386" },
                                 { name: "No body", phone: "916291576664" },
                                 { name: "Bro is alien", phone: "919903107102" },
-                                { name: "XYZ developer", phone: "7603014116" },
+                               
                                 { name: "Jobless banda", phone: "7450058394" },
                             ].map((friend, idx) => (
                                 <a
